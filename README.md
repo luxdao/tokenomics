@@ -1,5 +1,7 @@
 # Lux Tokenomics
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/tokenomics&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/tokenomics&ref=main&action=edit)
+
 **The single source of truth for LUX tokenomics and the complete Genesis NFT
 history** — original Ethereum mint → C-Chain migration → today. Every contract,
 every allocation, the full token-by-token mapping, backed by on-chain data.
