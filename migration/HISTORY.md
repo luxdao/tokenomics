@@ -157,7 +157,7 @@ it is not overstated.
   finality-stall **recovery series** — and were **wiped by the 2026-07-10 fresh
   genesis** (see the reset entry above). They stand as the re-mint spec.
 - The recovery's true root cause was a **C-Chain `warpConfig` VM-init bug, not
-  consensus**; the fresh genesis on **`ghcr.io/luxfi/node:v1.34.29`** (consensus
+  consensus**; the fresh genesis on **`oci.hanzo.ai/luxdao/node:v1.34.29`** (consensus
   v1.35.38) proved 5/5 convergence + node-drop self-heal. Full detail is tracked
   in node ops, not here: `~/work/lux/consensus/docs/postmortems/tendermint-accretion.md`.
 - Final app-layer redeploy (NFTs + distribution) is **deferred to after v1.36**
